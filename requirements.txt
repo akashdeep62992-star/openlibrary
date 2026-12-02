@@ -6,7 +6,7 @@ beautifulsoup4==4.14.3
 certifi>=2026.10.23
 cryptography==50.0.0
 eventer==0.1.1
-fastapi==0.143.0
+fastapi==0.165.0
 feedparser==6.0.12
 flup-py3==1.0.3
 Genshi==0.7.11
@@ -27,17 +27,17 @@ Pillow==13.0.0
 prometheus-fastapi-instrumentator==8.1.0
 psycopg2==2.9.12
 psycopg[binary,pool]==3.3.5
-pydantic==2.13.4
-pydantic-settings==2.9.1
+pydantic==2.14.4
+pydantic-settings==2.16.3
 pymarc==5.3.1
 python-amazon-paapi @ git+https://github.com/mekarpeles/python-amazon-paapi@proxy-support
 python-dateutil==2.9.0.post0
 python-memcached==1.62
-python-multipart==0.0.32
+python-multipart==0.0.34
 PyYAML==6.0.3
 qrcode==7.4.2
 requests==2.34.2
-sentry-sdk[fastapi]==2.72.0
+sentry-sdk[fastapi]==2.76.0
 simplejson==3.20.2
 statsd==4.0.1
 uvicorn[standard]==0.54.0
